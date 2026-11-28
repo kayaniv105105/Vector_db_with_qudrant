@@ -1,0 +1,10 @@
+# Ignore everything at workspace root
+/*
+# Keep root gitignore
+
+# Keep MP1 project
+!/Demo Files/
+!/W7_Practice_Assignment_Solution_Activity/
+
+# Keep root gitignore
+!/.gitignore
